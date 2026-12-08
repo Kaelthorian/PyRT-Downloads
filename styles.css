@@ -32,6 +32,9 @@ h1 span{display:block;font-size:1.32em;letter-spacing:-.068em;margin-inline-star
 .download:hover{transform:translateY(-2px)}
 .download:hover::before{background:#ffa34c}
 .download svg{flex:none}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.15rem}
+.discord-link{display:inline-flex;align-items:center;justify-content:center;min-height:2.85rem;padding:.4rem .95rem;border:1px solid #fff1cd85;background:#101116d9;color:var(--ink);font:italic 700 1.2rem/1.2 var(--type);text-decoration:none}
+.discord-link:hover{border-color:#ff9e5c;color:#ffbd8f}
 .notes{display:table;margin-top:.9rem;color:var(--muted);text-underline-offset:.28em;font-size:.98rem}
 .guide{padding-block:1.25rem 2.65rem}
 h2,h3{font-family:var(--type);font-style:italic;margin:0;line-height:1.05}
