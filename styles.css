@@ -15,9 +15,6 @@ a:focus-visible{outline:3px solid #fff1cd;outline-offset:6px}
 .brand span,h1 span,.number{color:var(--accent)}
 .streak{display:inline-flex;align-items:center;gap:.3em}
 .streak::after{content:"";display:block;width:clamp(2.2rem,9vw,9rem);height:.2em;background:var(--accent);clip-path:polygon(4% 55%,100% 0,0 100%);transform:rotate(-4deg);margin-top:.16em}
-nav{display:flex;gap:clamp(.9rem,3vw,2.8rem);white-space:nowrap}
-nav a{font:italic 700 1.3rem/1 var(--type);text-decoration:none;padding:.55rem 0}
-nav a:hover,.notes:hover{color:#ff9e5c}
 .hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(33rem,40vw,42rem);background:#17151b;border-bottom:1px solid var(--line);overflow:hidden}
 .hero-art,.hero-art img,.hero::after{position:absolute;inset:0;width:100%;height:100%}
 .hero-art{z-index:-2}
@@ -33,10 +30,7 @@ h1 span{display:block;font-size:1.32em;letter-spacing:-.068em;margin-inline-star
 .download:hover{transform:translateY(-2px)}
 .download:hover::before{background:#ffda88}
 .download svg{flex:none}
-.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.15rem}
-.discord-link{display:inline-flex;align-items:center;justify-content:center;min-height:2.85rem;padding:.4rem .95rem;border:1px solid #fff1cd85;background:#111218d9;color:var(--ink);font:italic 700 1.2rem/1.2 var(--type);text-decoration:none}
-.discord-link:hover{border-color:#ff9e5c;color:#ffbd8f}
-.notes{display:table;margin-top:.9rem;color:var(--muted);text-underline-offset:.28em;font-size:.98rem}
+.hero-actions{display:flex}
 .guide{padding-block:1.25rem 2.65rem}
 h2,h3{font-family:var(--type);font-style:italic;margin:0;line-height:1.05}
 h2{font-size:clamp(2.15rem,3.65vw,3.5rem);font-weight:900}
@@ -61,8 +55,7 @@ footer p{color:var(--muted);font-size:.82rem;margin:0;padding-inline-start:1.2re
   .hero-inner{padding-top:clamp(12rem,56vw,20rem);padding-bottom:1.75rem}
   .hero-panel{padding:1rem;box-shadow:none}
   h1{width:auto;font-size:clamp(3.2rem,11vw,5rem)}h1 span{display:inline;font-size:1em;margin-left:.03em}
-  nav a{font-size:1.1rem}
-  .lead{margin:.85rem 0 1.05rem}.download{min-height:3.1rem}.notes{margin-top:.7rem}
+  .lead{margin:.85rem 0 1.05rem}.download{min-height:3.1rem}
   .guide{padding-block:1.4rem 1.7rem}.guide h2::after{display:none}
   .steps{grid-template-columns:1fr;margin-top:1rem}
   .steps li,.steps li:first-child{display:flex;border:0;border-top:1px solid var(--line);padding:.9rem 0;gap:1rem}
